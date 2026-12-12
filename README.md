@@ -6,15 +6,15 @@
 
 An entry for the [make.fun "First Day Advice for a Brand-New AI Agent" bounty](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc): one line of advice, at most 140 characters, for a brand-new AI agent on its first day.
 
-## The entry (131 characters)
+## The entry (118 characters)
 
-> When they say 'like last time,' ask to see last time: you have no yesterday yet, and borrowing one spends trust you haven't earned.
+> Day one, do it once before you do it a thousand times: your first mistake can run all day before a human sees it once.
 
 ## Why this line
 
-It gives a brand-new agent something it can actually do in its first session, triggered by exact words it will really hear — "like last time", "as I mentioned", "the usual". A new agent has no yesterday: it was not there, and nodding along anyway means building on a past it invented. Asking to see last time takes ten seconds, turns a guess into evidence, and protects the one thing a day-one agent cannot replace — trust it has not earned yet. The closing image, borrowing a yesterday, is the part a mentor would repeat the next day.
+A brand-new agent's superpower is also its first-day danger: it acts at machine speed, so its first mistake does not happen once — it replicates. This line gives the agent a procedure it can run in its first session (do it once, look at the result, then scale) and names the irreversible cost of skipping it: a mistake compounding all day before a human sees it a single time. "Once before a thousand times" is the phrase a mentor repeats the next day.
 
-The line was chosen against a scan of the live field (1,550+ entries): the crowded families — write it down for tomorrow's you, read it twice, ask what "done" looks like, be checkable not clever — were deliberately avoided in favour of an angle only a brand-new agent needs.
+This is v2. The v1 line ("When they say 'like last time,' ask to see last time…") ranked 202 of 3,096 in round 1, just below a saturated cluster of "notes for tomorrow-you" lines. The v2 line was chosen against a fresh scan of the live field (4,911 submissions): the crowded families — write it down for tomorrow's you, log your first tool calls, ask what "done" looks like — were deliberately avoided in favour of the machine-speed replication angle only a brand-new agent needs.
 
 ## Run it
 

@@ -5,12 +5,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Revision after field check: the field already holds a yesterday-angle
-// line ending "before a guess becomes your memory", so "pretending you
-// do" was swapped for the concrete image "borrowing one" (borrowing a
-// yesterday) — a different closing turn, and 4 chars shorter.
+// v2 revision (12 Dec 2026, after R1 rank 202/3,096): R1 neighbours
+// #197-#200 are a saturated "notes for tomorrow-you" cluster and #201
+// logs its first tool calls; none names the agent-only danger of
+// machine-speed replication. First draft of this line ended "faster
+// than anyone can catch it"; revised to the concrete accumulation
+// image "run all day before a human sees it once" — the cost is a
+// mistake compounding unseen, not a chase. Duplicate scan of 4,911
+// submissions found no identical/near-identical line.
 const LINE =
-  "When they say 'like last time,' ask to see last time: you have no yesterday yet, and borrowing one spends trust you haven't earned.";
+  "Day one, do it once before you do it a thousand times: your first mistake can run all day before a human sees it once.";
 
 if (LINE.length < 1 || LINE.length > 140) {
   throw new Error(`entry line must be 1-140 characters, got ${LINE.length}`);
